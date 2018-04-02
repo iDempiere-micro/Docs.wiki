@@ -4,3 +4,4 @@ The motivations for the iDempiere micro projects:
 * reuse great work done in the iDempiere project
 * add tests
 * split the big org.adempiere.base bundle
+* use [Kotlin](https://kotlinlang.org/) as much as possible
