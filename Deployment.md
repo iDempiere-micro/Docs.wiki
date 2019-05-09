@@ -1,0 +1,1 @@
+As the resulting JAR is a simple self contained JAR, a machine with JRE 1.8 is the only requirement.
